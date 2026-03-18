@@ -1,0 +1,8 @@
+[
+  {"id":1,"name":"Alice Johnson","email":"alice.johnson@example.com","phone":"(555) 123-4567"},
+  {"id":2,"name":"Bob Patel","email":"bob.patel@example.com","phone":"(555) 234-5678"},
+  {"id":3,"name":"Carla Gomez","email":"carla.gomez@example.com","phone":"(555) 345-6789"},
+  {"id":4,"name":"Daniel Kim","email":"daniel.kim@example.com","phone":"(555) 456-7890"},
+  {"id":5,"name":"Eve Thompson","email":"eve.thompson@example.com","phone":"(555) 567-8901"},
+  {"id":6,"name":"Fahad Khan","email":"fahad.khan@example.com","phone":"(555) 678-9012"}
+]
